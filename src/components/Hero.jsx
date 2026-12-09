@@ -50,7 +50,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-sky-300/30 bg-white/10 px-4 py-1.5 text-sm font-medium text-sky-200"
           >
             <LuGraduationCap size={16} aria-hidden="true" />
-            BSc Civil Engineer · CGPA 3.64/4.0
+            BSc Civil Engineer · Grade A
           </motion.div>
 
           <motion.h1
@@ -58,11 +58,11 @@ export default function Hero() {
             initial="hidden"
             animate="show"
             variants={fade}
-            className="mt-6 font-display text-[2.2rem] font-extrabold leading-[1.05] tracking-tight text-white sm:whitespace-nowrap sm:text-5xl lg:text-6xl xl:text-[4.25rem]"
+            className="mt-6 font-display text-[2.05rem] font-extrabold leading-[1.05] tracking-tight text-white sm:whitespace-nowrap sm:text-5xl lg:text-6xl xl:text-[4.25rem]"
           >
-            Wali{" "}
+            Engr.{" "}
             <span className="bg-gradient-to-r from-sky-300 to-blue-400 bg-clip-text text-transparent">
-              Ullah
+              Wali Ullah
             </span>
           </motion.h1>
 
@@ -128,31 +128,54 @@ export default function Hero() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 28 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.35, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          initial={{ opacity: 0, scale: 0.9, y: 24 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ delay: 0.3, duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
           className="relative mx-auto w-64 sm:w-80"
         >
-          <div
+          <motion.div
             aria-hidden="true"
-            className="absolute -inset-3 animate-spinSlow rounded-[1.6rem] bg-[conic-gradient(from_0deg,#38bdf8,transparent_40%,#3b82f6_60%,transparent)] opacity-60 blur-md"
+            animate={reduce ? {} : { scale: [1, 1.07, 1], opacity: [0.45, 0.75, 0.45] }}
+            transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+            className="absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-sky-400/35 via-blue-500/25 to-cyan-300/35 blur-xl"
           />
           <motion.div
-            animate={reduce ? {} : { y: [0, -10, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            whileHover={{ scale: 1.03, rotate: -1 }}
-            className="relative"
+            aria-hidden="true"
+            animate={reduce ? {} : { rotate: 360 }}
+            transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
+            className="pointer-events-none absolute -inset-2.5 rounded-[1.5rem] border border-dashed border-sky-300/45"
+          />
+          <motion.div
+            animate={
+              reduce
+                ? {}
+                : {
+                    y: [0, -8, 0, -4, 0],
+                    rotateZ: [0, 1.3, 0, -1.3, 0],
+                  }
+            }
+            transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+            whileHover={{ scale: 1.04, y: -4, rotateZ: 0 }}
+            className="group relative overflow-hidden rounded-2xl border-4 border-white/90 bg-slate-100 shadow-lift"
           >
             <img
               src="/wali.jpg"
-              alt="Portrait of Wali Ullah"
-              className="relative aspect-square w-full rounded-2xl border-4 border-white/90 bg-slate-100 object-cover object-top shadow-lift"
+              alt="Portrait of Engr. Wali Ullah"
+              className="aspect-square w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"
             />
           </motion.div>
-          <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-lg border border-line bg-card px-4 py-2.5 text-sm font-medium text-ink shadow-card">
+          <motion.div
+            animate={reduce ? {} : { y: [0, 3, 0] }}
+            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+            className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-lg border border-line bg-card px-4 py-2.5 text-sm font-medium text-ink shadow-card"
+          >
             <LuMapPin size={16} className="text-amber-deep" aria-hidden="true" />
             Shangla · Karachi, Pakistan
-          </div>
+          </motion.div>
         </motion.div>
       </div>
     </section>

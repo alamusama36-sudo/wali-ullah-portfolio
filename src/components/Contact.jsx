@@ -44,7 +44,7 @@ export default function Contact() {
           </div>
         </Reveal>
         <p className="pt-10 text-center text-sm text-slate">
-          © {year} Wali Ullah · BSc Civil Engineer
+          © {year} Engr. Wali Ullah · BSc Civil Engineer
         </p>
       </div>
     </section>

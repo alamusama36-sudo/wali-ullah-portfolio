@@ -28,7 +28,7 @@ export default function Header() {
             <LuHardHat size={18} aria-hidden="true" />
           </span>
           <span className="font-display text-lg font-semibold tracking-tight text-ink">
-            Wali Ullah
+            Engr. Wali Ullah
           </span>
         </a>
         <nav className="hidden items-center gap-7 text-[15px] font-medium text-slate md:flex">

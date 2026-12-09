@@ -1,9 +1,9 @@
 export const profile = {
-  name: "Wali Ullah",
+  name: "Engr. Wali Ullah",
   role: "BSc Civil Engineer",
-  credentials: "BSc Civil Engineering (CGPA 3.64/4.0) · UET Peshawar, Bannu Campus",
+  credentials: "BSc Civil Engineering · Grade A · UET Peshawar, Bannu Campus",
   location: "Towa Sundvi, Puran, Distt. Shangla",
-  email: "22bnciv1241@uetpeshawar.edu.pk",
+  email: "malikwaliullah571@gmail.com",
   phone: "0342-9651528",
   objective:
     "To secure a challenging position as an Associate Civil Engineer where I can apply my skills and knowledge to contribute to the success of the organization.",
@@ -48,18 +48,18 @@ export const education = [
     period: "2022 — 2026",
     degree: "BSc Civil Engineering",
     school: "UET Peshawar, Bannu Campus",
-    detail: "CGPA 3.64 / 4.0",
+    detail: "Grade A",
   },
   {
     period: "2022",
     degree: "Intermediate (F.Sc. Pre-Engineering)",
     school: "Govt. Degree College Puran, Shangla · BISE Swat",
-    detail: "Grade A1 · 843 out of 1100 marks",
+    detail: "Grade A",
   },
   {
     period: "2020",
     degree: "SSC (Matriculation)",
     school: "Govt. High School Faiza Puran · BISE Swat",
-    detail: "",
+    detail: "Grade A",
   },
 ];
